@@ -23,6 +23,9 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
+
+app.UseStaticFiles();
+app.UseRouting();
 app.UseHttpsRedirection();
 app.UseRouting();
 app.UseAuthorization();
@@ -32,3 +35,4 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}");
 
 app.Run();
+
