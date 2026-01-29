@@ -21,12 +21,11 @@ namespace SkillSwap.Models
         [MaxLength(ValidationConstants.EmailMaxLength)]
         public string Email { get; set; }
 
-        
-        [MaxLength(ValidationConstants.PhoneNumberMaxLength)]        
-        public string PhoneNumber { get; set; }
-        [Required]
 
-        
+        [MaxLength(ValidationConstants.PhoneNumberMaxLength)]
+        public string PhoneNumber { get; set; } = null!;
+
+        [Required]       
         public DateTime DateOfJoining { get; set; }
 
 
